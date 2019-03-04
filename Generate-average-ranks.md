@@ -1,1 +1,1 @@
-scratch
+Different methodologies and weights for ranks?
