@@ -1,1 +1,1 @@
-Scratch
+What does spring boot have available?
