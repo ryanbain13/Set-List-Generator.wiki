@@ -1,3 +1,3 @@
-Curves
-Genre
-Shuffle options
+Curves  
+Genre  
+Shuffle options  
