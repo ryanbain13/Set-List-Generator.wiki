@@ -1,1 +1,1 @@
-[Infrastructure](Infrastructure)
+[Infrastructure](https://github.com/ryanbain13/Set-List-Generator/wiki/Infrastructure)
