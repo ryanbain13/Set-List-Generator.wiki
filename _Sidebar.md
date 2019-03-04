@@ -1,9 +1,6 @@
 * [Infrastructure](https://github.com/ryanbain13/Set-List-Generator/wiki/Infrastructure)
 * [Song Object](https://github.com/ryanbain13/Set-List-Generator/wiki/Song-Object)
-* Song Ranks
-* Generate Average Ranks
-* Setup List type
-  * Curves
-  * Genre / Shuffle
-* Generate List
-  * Save / Delete List
+* [Song Ranks](https://github.com/ryanbain13/Set-List-Generator/wiki/Song-Ranks)
+* [Generate Average Ranks](https://github.com/ryanbain13/Set-List-Generator/wiki/Generate-average-ranks)
+* [Setup List Type](https://github.com/ryanbain13/Set-List-Generator/wiki/Setup-list-type)
+* [Generate List](https://github.com/ryanbain13/Set-List-Generator/wiki/Generate-list)
