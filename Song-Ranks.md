@@ -1,1 +1,1 @@
-scratch
+Do we need to have a custom formula for generating rank weights and averaging?
