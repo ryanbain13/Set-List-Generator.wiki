@@ -1,4 +1,4 @@
 
 ***
-**### Stashmill / Gas Lamp Solutions**
+### **Stashmill / Gas Lamp Solutions**
 ***
