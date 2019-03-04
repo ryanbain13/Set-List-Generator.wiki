@@ -1,1 +1,1 @@
-scratch
+Can I do an H2 embedded DB that could be stored in another accessible directory for the web server user?
