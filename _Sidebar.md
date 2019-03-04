@@ -4,4 +4,4 @@
 * [Generate Average Ranks](https://github.com/ryanbain13/Set-List-Generator/wiki/Generate-average-ranks)
 * [Setup List Type](https://github.com/ryanbain13/Set-List-Generator/wiki/Setup-list-type)
 * [Generate List](https://github.com/ryanbain13/Set-List-Generator/wiki/Generate-list)
-* [Notes](https://github.com/ryanbain13/Set-List-Generator/wiki/Generate-list)
+* [Notes](https://github.com/ryanbain13/Set-List-Generator/wiki/Notes)
