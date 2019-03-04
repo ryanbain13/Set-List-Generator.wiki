@@ -1,1 +1,1 @@
-scratch
+Maven if possible
