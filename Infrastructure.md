@@ -6,4 +6,5 @@
 * [Choose Front end / Back end Communication Mechanism](https://github.com/ryanbain13/Set-List-Generator/wiki/Choose-backend---frontend-communication-mechanism)
 * [Choose Front end language](https://github.com/ryanbain13/Set-List-Generator/wiki/Choose-Front-end-language)
 * [Security / Auth](https://github.com/ryanbain13/Set-List-Generator/wiki/Security---Auth)
+* [Caching] ()
 
