@@ -1,4 +1,4 @@
-* Investigate Cloud Hosting
+* [Investigate Cloud Hosting](https://github.com/ryanbain13/Set-List-Generator/wiki/Investigate-cloud-hosting)
 * Choose Web Server
 * Choose DB
 * Choose Back end Language
