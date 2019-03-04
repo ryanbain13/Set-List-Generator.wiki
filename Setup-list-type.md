@@ -1,1 +1,3 @@
-scratch
+Curves
+Genre
+Shuffle options
